@@ -109,6 +109,7 @@
       ramfetch
       resvg
       ripdrag
+      ripgrep
       rustup
       sd
       shfmt
