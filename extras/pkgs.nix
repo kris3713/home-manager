@@ -69,7 +69,7 @@
       goimports-reviser
       gopls
       grex
-      hadolint
+      # hadolint
       harper
       impl
       jless
