@@ -71,6 +71,8 @@ in {
 
     "${userConfigDir}/beets/config.yaml".source = ./.config/beets/config.yaml;
 
+    "${userConfigDir}/lazygit/config.yml".source = ./.config/lazygit/config.yml;
+
     "${userConfigDir}/btop/themes" = {
       recursive = true;
       source = "${catppuccin-btop-theme}/themes";
