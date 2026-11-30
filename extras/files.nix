@@ -5,6 +5,7 @@
   inputs,
   ## user-defined variables
   pkgs,
+  llmAgents,
   ...
 }: let
   inherit (config.home) homeDirectory;
@@ -61,6 +62,9 @@ in {
 
     # doge alias
     "${userBinDir}/dog".source = "${pkgs.dogedns}/bin/doge";
+
+    # opencode2 alias
+    "${userBinDir}/opencode".source = "${llmAgents.opencode2}/bin/opencode2";
 
     ## Others
     "${userConfigDir}/yt-dlp/config".source = ./.config/yt-dlp/config;
