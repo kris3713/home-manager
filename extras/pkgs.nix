@@ -14,7 +14,6 @@
     (with llmAgents; [
       codex
       claude-code
-      opencode
     ])
     ++
     ## other packages
