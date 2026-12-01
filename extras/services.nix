@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}: let
+{config, ...}: let
   inherit (config.home) homeDirectory;
 
   userDataDir = "${homeDirectory}/.local/share";
@@ -24,19 +20,6 @@ in {
               -config '${homeDirectory}/llama-swap/config.yaml' \
               -watch-config --listen 0.0.0.0:1234
           '';
-        };
-        Install.WantedBy = ["default.target"];
-      };
-      backrest = {
-        Unit = {
-          Description = "backrest service";
-          Wants = "network-online.target";
-          After = "network-online.target";
-        };
-        Service = {
-          Type = "simple";
-          Restart = "always";
-          ExecStart = "${pkgs.backrest}/bin/backrest-tray";
         };
         Install.WantedBy = ["default.target"];
       };
