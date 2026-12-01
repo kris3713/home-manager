@@ -33,7 +33,6 @@
       ast-grep
       atomicparsley
       babelfish
-      backrest
       bit
       broot
       bottom
@@ -109,7 +108,6 @@
       powershell-editor-services
       ramfetch
       resvg
-      restic
       ripdrag
       ripgrep
       rustup
