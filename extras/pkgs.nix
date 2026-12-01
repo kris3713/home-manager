@@ -52,6 +52,7 @@
       # dprint
       duf
       dust
+      duplicati
       editorconfig-checker
       emacs-pgtk
       eza
