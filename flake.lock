@@ -144,11 +144,11 @@
     "completions_fish": {
       "flake": false,
       "locked": {
-        "lastModified": 1795510572,
-        "narHash": "sha256-ZGakDZOuob1rRAlq20dIumXQShMeCvo+iaGKPku70EU=",
+        "lastModified": 1796452672,
+        "narHash": "sha256-+HSg/eZahgMfUurSsKzaACPQ1E4crkpI0KS+N5uGnz0=",
         "owner": "kidonng",
         "repo": "completions.fish",
-        "rev": "33d35f3c241d3d88e0e803281944a5008862d984",
+        "rev": "c1c6d05d3d961b095506cc1d309c627f3f9f0833",
         "type": "github"
       },
       "original": {
@@ -201,12 +201,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1796401240,
-        "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
-        "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
-        "revCount": 7674,
+        "lastModified": 1796442876,
+        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
+        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+        "revCount": 7675,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7674%2Brev-d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c/01a241dc-75d3-7401-bb2e-d5c5a92598ea/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7675%2Brev-40c962e04f1b4b9cc9d3c2cbffd353671569e064/01a24457-da6b-7bf0-a483-786f9c1d3871/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -221,11 +221,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796383335,
-        "narHash": "sha256-BKUyURWq3cfBdaL4L/A/iYy6rEbAyzCabeNND4WYFEQ=",
+        "lastModified": 1796457869,
+        "narHash": "sha256-qYqQHnui1zoi17ofQmYcxyAOKUhTFUATzX8083LXiN0=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "b4395da61243d9e08fbcbca904c1907e5f12142d",
+        "rev": "1d0d27de0d5df22d022daaf30e15f434621a86e4",
         "type": "github"
       },
       "original": {
