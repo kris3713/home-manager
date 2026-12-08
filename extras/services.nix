@@ -37,7 +37,7 @@ in {
     containers.jellyfin = {
       autoStart = true;
       autoUpdate = "registry";
-      image = "docker.io/jellyfin/jellyfin:latest";
+      image = "ghcr.io/jellyfin/jellyfin:latest";
       description = "Podman jellyfin container service";
       extraPodmanArgs = [
         "--pull=always"
