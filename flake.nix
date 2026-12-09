@@ -49,6 +49,12 @@
     ## end of FISH plugins
 
     ## Catppuccin themes
+    # atuin
+    catppuccin-atuin-theme = {
+      url = "github:catppuccin/atuin";
+      flake = false;
+    };
+
     # Ghostty
     catppuccin-ghostty-theme = {
       url = "github:catppuccin/ghostty";

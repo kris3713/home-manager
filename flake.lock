@@ -29,6 +29,22 @@
         "type": "github"
       }
     },
+    "catppuccin-atuin-theme": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1772473626,
+        "narHash": "sha256-4V9Rz37PlBLB1E3JVVYzrJwe9XXlKAFAO5gxWW/cTCw=",
+        "owner": "catppuccin",
+        "repo": "atuin",
+        "rev": "68aa64b77573c235044b614e752a781701af4eec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "catppuccin",
+        "repo": "atuin",
+        "type": "github"
+      }
+    },
     "catppuccin-bat-theme": {
       "flake": false,
       "locked": {
@@ -316,6 +332,7 @@
     },
     "root": {
       "inputs": {
+        "catppuccin-atuin-theme": "catppuccin-atuin-theme",
         "catppuccin-bat-theme": "catppuccin-bat-theme",
         "catppuccin-btop-theme": "catppuccin-btop-theme",
         "catppuccin-delta-theme": "catppuccin-delta-theme",
