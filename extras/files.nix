@@ -115,6 +115,8 @@ in {
 
     "${userConfigDir}/topgrade.toml".source = ./.config/topgrade.toml;
 
+    "${userConfigDir}/contour/contour.yml".source = ./.config/contour/contour.yml;
+
     "${homeDirectory}/catppuccin-delta-theme.gitconfig".source = "${catppuccin-delta-theme}/catppuccin.gitconfig";
 
     "${homeDirectory}/.icons/capitaine-cursors".source = "${pkgs.capitaine-cursors}/share/icons/capitaine-cursors";
