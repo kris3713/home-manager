@@ -1,6 +1,10 @@
 profiles:
   main:
     colors: 'catppuccin_macchiato'
+    cursor:
+      shape: 'bar'
+      blinking: false
+      blinking_interval: 500
     font:
       size: 14
       locator: native
@@ -16,7 +20,7 @@ profiles:
         slant: normal
         features: []
       emoji: 'emoji'
-
+#
 # Author: Catppuccin Org (https://github.com/catppuccin)
 color_schemes:
   catppuccin_latte:
