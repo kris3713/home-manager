@@ -3,7 +3,7 @@ profiles:
     colors: 'catppuccin_macchiato'
     cursor:
       shape: 'bar'
-      blinking: false
+      blinking: true
       blinking_interval: 500
     font:
       size: 14
