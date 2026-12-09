@@ -67,6 +67,18 @@ in {
     "${userBinDir}/opencode".source = "${llmAgents.opencode2}/bin/opencode2";
 
     ## Others
+    "${userConfigDir}/atuin/themes" = {
+      recursive = true;
+      source = "${catppuccin-atuin-theme}/themes";
+    };
+
+    "${userConfigDir}/atuin/config.toml".text =
+      # toml
+      ''
+        [theme]
+        name = 'catppuccin-macchiato-sapphire'
+      '';
+
     "${userConfigDir}/yt-dlp/config".source = ./.config/yt-dlp/config;
 
     "${userConfigDir}/beets/config.yaml".source = ./.config/beets/config.yaml;
