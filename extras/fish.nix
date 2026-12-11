@@ -19,7 +19,7 @@ in {
     enable = true;
     shellInit = ''
       # source other fish config
-      source '${fishDir}/config.backup.fish'
+      source '${fishDir}/config.extra.fish'
     '';
 
     plugins =
