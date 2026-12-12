@@ -44,6 +44,17 @@
             }
           }
         },
+        "flint-v1.1": {
+          "name": "flint-v1.1",
+          "modelID": "flint-v1.1",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true,
+              "toggle": true
+            }
+          }
+        }
       }
     },
   },
