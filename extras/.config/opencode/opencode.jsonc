@@ -33,9 +33,9 @@
         "baseURL": "http://127.0.0.1:1234/v1"
       },
       "models": {
-        "Qwen3.6-35B-A3B": {
-          "name": "Qwen3.6-35B-A3B",
-          "modelID": "Qwen3.6-35B-A3B",
+        "Qwen4-35B-A3B": {
+          "name": "Qwen4-35B-A3B",
+          "modelID": "Qwen4-35B-A3B",
           "capabilities": {
             "tools": true,
             "reasoning": {
