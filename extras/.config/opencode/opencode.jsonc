@@ -24,7 +24,7 @@
   "websearch": {
     "provider": "exa"
   },
-  "model": "llama-swap/Qwen3.6-35B-A3B",
+  "model": "llama-swap/Qwen4-35B-A3B",
   "providers": {
     "llama-swap": {
       "name": "llama-swap",
