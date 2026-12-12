@@ -73,7 +73,7 @@
         "command": [
           "codebase-memory-mcp"
         ],
-        "disabled": true
+        "disabled": false
       },
     }
   }
