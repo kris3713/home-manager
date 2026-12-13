@@ -78,20 +78,20 @@
         ],
         "disabled": true
       },
-      "codebase-memory-mcp": {
-        "type": "local",
-        "command": [
-          "codebase-memory-mcp"
-        ],
-        "disabled": false
-      },
       "mcp-screenshot-server": {
         "type": "local",
         "command": [
           "universal-screenshot-mcp"
         ],
         "disabled": false
-      }
+      },
+      // "codebase-memory-mcp": {
+      //   "type": "local",
+      //   "command": [
+      //     "codebase-memory-mcp"
+      //   ],
+      //   "disabled": false
+      // },
     }
   }
 }
