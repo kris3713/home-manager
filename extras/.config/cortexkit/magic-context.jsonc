@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/cortexkit/magic-context/master/assets/magic-context.schema.json",
   "historian": {
     "opencode": {
-      "model": "llama-swap/Inkling-2-Mini"
+      "model": "llama-swap/Qwen4-35B-A3B"
     }
   }
 }
