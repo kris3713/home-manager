@@ -123,6 +123,8 @@ in {
 
     "${userConfigDir}/opencode/opencode.jsonc".source = ./.config/opencode/opencode.jsonc;
 
+    "${userConfigDir}/cortexkit/magic-context.jsonc".source = ./.config/cortexkit/magic-context.jsonc;
+
     "${userConfigDir}/ov/config.yaml".source = ./.config/ov/config.yaml;
 
     "${userConfigDir}/topgrade.toml".source = ./.config/topgrade.toml;
