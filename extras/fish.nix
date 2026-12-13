@@ -17,12 +17,17 @@ in {
   # Manage the fish shell using Nix and Home Manager.
   programs.fish = {
     enable = true;
-    shellInit = ''
-      # source other fish config
-      source '${fishDir}/config.extra.fish'
+    shellInit =
+      # fish
+      ''
+        # source other fish config
+        source '${fishDir}/config.extra.fish'
 
-      remove_path "$PIXI_HOME/envs/default/bin"
-    '';
+        # if the user is not on ssh, remove this from PATH
+        if not test -z "$SSH_CLIENT"
+            remove_path "$PIXI_HOME/envs/default/bin"
+        end
+      '';
 
     plugins =
       ## fish plugins packaged in nixpkgs
