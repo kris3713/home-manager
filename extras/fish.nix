@@ -24,7 +24,7 @@ in {
         source '${fishDir}/config.extra.fish'
 
         # if the user is not on ssh, remove this from PATH
-        if not test -z "$SSH_CLIENT"
+        if not set -q SSH_CLIENT
             remove_path "$PIXI_HOME/envs/default/bin"
         end
       '';
