@@ -1,9 +1,10 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
+    "@cortexkit/aft-opencode@latest",
     "@cortexkit/opencode-magic-context@latest",
     {
-      "package": "@tomdewildt/opencode-lsp",
+      "package": "@tomdewildt/opencode-lsp@latest",
       "options": {
         "severity": "warning",
         "servers": {
