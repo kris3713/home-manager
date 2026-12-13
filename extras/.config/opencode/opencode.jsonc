@@ -1,28 +1,34 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
-    "@cortexkit/opencode-magic-context@latest"
+    "@cortexkit/opencode-magic-context@latest",
+    {
+      "package": "@tomdewildt/opencode-lsp",
+      "options": {
+        "severity": "warning",
+        "servers": {
+          "oxlint": {
+            "command": [
+              "oxlint",
+              "--lsp"
+            ],
+            "extensions": [
+              ".ts",
+              ".tsx",
+              ".js",
+              ".jsx",
+              ".mjs",
+              ".cjs",
+              ".mts",
+              ".cts"
+            ]
+          }
+        }
+      }
+    }
   ],
   "compaction": {
     "auto": false
-  },
-  "lsp": {
-    "oxlint": {
-      "extensions": [
-        ".ts",
-        ".tsx",
-        ".js",
-        ".jsx",
-        ".mjs",
-        ".cjs",
-        ".mts",
-        ".cts"
-      ],
-      "command": [
-        "oxlint",
-        "--lsp"
-      ]
-    }
   },
   "websearch": {
     "provider": "exa"
