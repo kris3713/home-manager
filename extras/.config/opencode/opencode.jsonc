@@ -44,6 +44,17 @@
             }
           }
         },
+        "Inkling-2-Mini": {
+          "name": "Inkling-2-Mini",
+          "modelID": "Inkling-2-Mini",
+          "capabilities": {
+            "tools": true,
+            "reasoning": {
+              "supported": true,
+              "toggle": true
+            }
+          }
+        }
       }
     }
   },
