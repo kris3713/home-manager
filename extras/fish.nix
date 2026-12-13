@@ -20,6 +20,8 @@ in {
     shellInit = ''
       # source other fish config
       source '${fishDir}/config.extra.fish'
+
+      remove_path "$PIXI_HOME/envs/default/bin"
     '';
 
     plugins =
