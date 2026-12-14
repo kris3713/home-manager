@@ -20,6 +20,8 @@ profiles:
         slant: normal
         features: []
       emoji: 'emoji'
+    history:
+      hard_limit: 8000
 #
 # Author: Catppuccin Org (https://github.com/catppuccin)
 color_schemes:
