@@ -23,7 +23,44 @@
               ".mts",
               ".cts"
             ]
+          },
+          "bashls": {
+            "command": [
+              "bash-language-server",
+              "start"
+            ],
+            "extensions": [
+              "bash",
+              "sh"
+            ]
+          },
+          "fish-lsp": {
+            "command": [
+              "fish-lsp",
+              "start"
+            ],
+            "extensions": [
+              "fish"
+            ]
+          },
+          "rpmspec": {
+            "command": [
+              "rpm_lsp_server",
+              "--stdio"
+            ],
+            "extensions": [
+              "spec"
+            ]
+          },
+          "nil": {
+            "command": [
+              "nil"
+            ],
+            "extensions": [
+              "nix"
+            ]
           }
+          // TODO: Setup Typescript, Rust, and others here when needed
         }
       }
     }
