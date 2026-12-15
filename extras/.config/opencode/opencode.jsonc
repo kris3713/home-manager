@@ -24,7 +24,7 @@
               ".cts"
             ]
           },
-          "bashls": {
+          "bash-language-server": {
             "command": [
               "bash-language-server",
               "start"
