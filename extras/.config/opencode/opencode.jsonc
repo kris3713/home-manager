@@ -3,6 +3,8 @@
   "plugins": [
     "opencode-mem@latest",
     "@cortexkit/aft-opencode@latest",
+    "-opencode.tool.shell",
+    "-opencode.tool.patch",
     {
       "package": "@tomdewildt/opencode-lsp@latest",
       "options": {
