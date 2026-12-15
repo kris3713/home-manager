@@ -22,11 +22,6 @@ in {
       ''
         # source other fish config
         source '${fishDir}/config.extra.fish'
-
-        # if the user is not on ssh, remove this from PATH
-        if not set -q SSH_CLIENT
-            remove_path "$PIXI_HOME/envs/default/bin"
-        end
       '';
 
     plugins =
