@@ -22,6 +22,7 @@ profiles:
       emoji: 'emoji'
     history:
       hard_limit: 16000
+    maximized: true
 #
 # Author: Catppuccin Org (https://github.com/catppuccin)
 color_schemes:
