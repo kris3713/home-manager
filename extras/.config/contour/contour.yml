@@ -147,5 +147,5 @@ input_mapping:
   - mods:
       - Control
       - Shift
-    key: T
+    key: W
     action: CloseTab
