@@ -142,3 +142,10 @@ color_schemes:
       magenta: '#F5C2E7' # pink
       cyan: '#94E2D5' # teal
       white: '#A6ADC8' # subtext0
+#
+input_mapping:
+  - mods:
+      - Control
+      - Shift
+    key: T
+    action: CloseTab
