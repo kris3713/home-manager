@@ -63,6 +63,16 @@
             ]
           }
           // TODO: Setup Typescript, Rust, and others here when needed
+        },
+        "tools": {
+          "lsp_call_hierarchy": {
+            "disabled": true
+          }
+        },
+        "hooks": {
+          "read": {
+            "disabled": true
+          }
         }
       }
     }
