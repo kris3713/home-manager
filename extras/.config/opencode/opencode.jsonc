@@ -32,8 +32,8 @@
               "start"
             ],
             "extensions": [
-              "bash",
-              "sh"
+              ".bash",
+              ".sh"
             ]
           },
           "fish-lsp": {
@@ -42,7 +42,7 @@
               "start"
             ],
             "extensions": [
-              "fish"
+              ".fish"
             ]
           },
           "rpmspec": {
@@ -51,7 +51,7 @@
               "--stdio"
             ],
             "extensions": [
-              "spec"
+              ".spec"
             ]
           },
           "nil": {
@@ -59,7 +59,7 @@
               "nil"
             ],
             "extensions": [
-              "nix"
+              ".nix"
             ]
           }
           // TODO: Setup Typescript, Rust, and others here when needed
