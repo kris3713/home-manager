@@ -67,9 +67,6 @@
       }
     }
   ],
-  "compaction": {
-    "auto": false
-  },
   "websearch": {
     "provider": "exa"
   },
