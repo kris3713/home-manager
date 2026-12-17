@@ -91,10 +91,6 @@
               "supported": true,
               "toggle": true
             }
-          },
-          "limit": {
-            "context": 262144,
-            "output": 32768
           }
         },
         "Inkling-2-Mini": {
@@ -106,10 +102,6 @@
               "supported": true,
               "toggle": true
             }
-          },
-          "limit": {
-            "context": 262144,
-            "output": 32768
           }
         }
       }
