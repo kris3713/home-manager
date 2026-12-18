@@ -13,13 +13,6 @@
       "type": "stdio",
       "command": "universal-screenshot-mcp",
       "enabled": true
-    },
-    "deja-vu": {
-      "type": "stdio",
-      "command": "deja",
-      "args": [
-        "mcp"
-      ]
     }
   }
 }
