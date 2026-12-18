@@ -1,0 +1,10 @@
+providers:
+  llama-swap:
+    baseUrl: http://127.0.0.1:1234/v1
+    api: openai-completions
+    apiKey: LLAMA_SWAP_API_KEY
+    models:
+      - id: Qwen4-35B-A3B
+        name: Qwen4-35B-A3B
+      - id: Inkling-2-Mini
+        name: Inkling-2-Mini
