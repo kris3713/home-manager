@@ -45,6 +45,7 @@
       curlFull
       deadnix
       delve
+      deja-vu
       dnslookup
       # dragon-drop
       dogedns
@@ -52,7 +53,6 @@
       # dprint
       duf
       dust
-      # duplicati
       editorconfig-checker
       emacs-pgtk
       eza
