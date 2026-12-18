@@ -13,7 +13,6 @@
     ## llmAgents packages
     (with llmAgents; [
       codex
-      claude-code
       deja-vu
       opencode2
     ])
