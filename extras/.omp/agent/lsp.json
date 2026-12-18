@@ -1,0 +1,73 @@
+{
+  "servers": {
+    "oxlint": {
+      "command": "oxlint",
+      "args": [
+        "--lsp"
+      ],
+      "fileTypes": [
+        ".ts",
+        ".tsx",
+        ".js",
+        ".jsx",
+        ".mjs",
+        ".cjs",
+        ".mts",
+        ".cts"
+      ],
+      "rootMarkers": [
+        "package.json",
+        ".git"
+      ],
+      "isLinter": true
+    },
+    "bash-language-server": {
+      "command": "bash-language-server",
+      "args": [
+        "start"
+      ],
+      "fileTypes": [
+        ".sh",
+        ".bash"
+      ],
+      "rootMarkers": [
+        ".git"
+      ]
+    },
+    "fish-lsp": {
+      "command": "fish-lsp",
+      "args": [
+        "start"
+      ],
+      "fileTypes": [
+        ".fish"
+      ],
+      "rootMarkers": [
+        ".git"
+      ]
+    },
+    "rpmspec": {
+      "command": "rpm_lsp_server",
+      "args": [
+        "--stdio"
+      ],
+      "fileTypes": [
+        ".spec"
+      ],
+      "rootMarkers": [
+        ".git"
+      ]
+    },
+    "nil": {
+      "command": "nil",
+      "fileTypes": [
+        ".nix"
+      ],
+      "rootMarkers": [
+        "flake.nix",
+        "default.nix",
+        ".git"
+      ]
+    }
+  }
+}
