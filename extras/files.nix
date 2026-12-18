@@ -128,6 +128,8 @@ in {
       source = ./.omp/agent;
     };
 
+    "${homeDirectory}/.omp/.env".source = ./.omp/.env;
+
     "${userConfigDir}/ov/config.yaml".source = ./.config/ov/config.yaml;
 
     "${userConfigDir}/topgrade.toml".source = ./.config/topgrade.toml;
