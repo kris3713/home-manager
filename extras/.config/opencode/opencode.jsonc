@@ -2,7 +2,6 @@
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
     "opencode-deja@latest",
-    "opencode-mem@latest",
     "@cortexkit/aft-opencode@latest",
     "-opencode.tool.shell",
     "-opencode.tool.patch",
@@ -78,9 +77,7 @@
       }
     }
   ],
-  "websearch": {
-    "provider": "exa"
-  },
+  "websearch": false,
   "model": "llama-swap/Qwen4-35B-A3B",
   "providers": {
     "llama-swap": {
@@ -132,13 +129,10 @@
         ],
         "disabled": false
       },
-      // "codebase-memory-mcp": {
-      //   "type": "local",
-      //   "command": [
-      //     "codebase-memory-mcp"
-      //   ],
-      //   "disabled": false
-      // },
+      "tinyfish": {
+        "type": "remote",
+        "url": "https://agent.tinyfish.ai/mcp"
+      }
     }
   }
 }
