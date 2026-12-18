@@ -14,6 +14,7 @@
     (with llmAgents; [
       codex
       claude-code
+      deja-vu
       opencode2
     ])
     ++
@@ -45,7 +46,6 @@
       curlFull
       deadnix
       delve
-      deja-vu
       dnslookup
       # dragon-drop
       dogedns
