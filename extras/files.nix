@@ -123,7 +123,7 @@ in {
 
     "${userConfigDir}/opencode/opencode.jsonc".source = ./.config/opencode/opencode.jsonc;
 
-    "${homeDirectory}.omp/agent/models.yml".source = ./.omp/agent/models.yml;
+    "${homeDirectory}/.omp/agent/models.yml".source = ./.omp/agent/models.yml;
 
     "${userConfigDir}/ov/config.yaml".source = ./.config/ov/config.yaml;
 
