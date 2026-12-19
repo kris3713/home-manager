@@ -134,6 +134,8 @@ in {
 
     "${userConfigDir}/topgrade.toml".source = ./.config/topgrade.toml;
 
+    "${userConfigDir}/tombi".source = ./.config/tombi;
+
     "${userConfigDir}/contour/contour.yml".source = ./.config/contour/contour.yml;
 
     "${homeDirectory}/catppuccin-delta-theme.gitconfig".source = "${catppuccin-delta-theme}/catppuccin.gitconfig";
