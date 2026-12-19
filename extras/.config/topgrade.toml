@@ -120,6 +120,7 @@ disable = [
 
 # Custom commands
 [commands]
+oh-my-pi = 'omp plugin upgrade'
 'nix flake update for home-manager' = '$HOME/.config/home-manager/sync'
 'home-manager (with nix helper)' = 'nh home switch "$HOME/.config/home-manager" -L --impure'
 # home-manager = 'home-manager switch -L --impure'
