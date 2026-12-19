@@ -157,22 +157,6 @@
         "type": "github"
       }
     },
-    "completions_fish": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797360627,
-        "narHash": "sha256-C2wYi/AaJQl9MqQL/GlPH0aJD85U8Av1l7GWsBsCiLw=",
-        "owner": "kidonng",
-        "repo": "completions.fish",
-        "rev": "87c26add718bbf192f0bc28d8e95c3fa118b4ad1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kidonng",
-        "repo": "completions.fish",
-        "type": "github"
-      }
-    },
     "fisher": {
       "flake": false,
       "locked": {
@@ -340,7 +324,6 @@
         "catppuccin-lsd-theme": "catppuccin-lsd-theme",
         "catppuccin-micro-theme": "catppuccin-micro-theme",
         "chromeos-kde": "chromeos-kde",
-        "completions_fish": "completions_fish",
         "fisher": "fisher",
         "home-manager": "home-manager",
         "llm-agents": "llm-agents",
