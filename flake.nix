@@ -22,11 +22,6 @@
 
     ### Non-Flakes
     ## FISH plugins
-    completions_fish = {
-      url = "github:kidonng/completions.fish";
-      flake = false;
-    };
-
     fisher = {
       url = "github:jorgebucaran/fisher";
       flake = false;
