@@ -47,7 +47,8 @@ disable = [
   'flutter',
   # 'flatpak',
   'atom',
-  'chezmoi'
+  'chezmoi',
+  'github_cli_skills'
 ]
 
 # harper:ignore
