@@ -15,6 +15,16 @@
       codex
       deja-vu
       opencode2
+      (hermes-agent.override {
+        extras = [
+          "acp"
+          "mcp"
+          "exa"
+          "firecrawl"
+          "parallel-web"
+          "ddgs"
+        ];
+      })
     ])
     ++
     ## other packages
