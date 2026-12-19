@@ -7,14 +7,12 @@
 # harper:ignore
 # paths = ["/etc/topgrade.toml"]
 
-
 [misc]
 # Run `sudo -v` to cache credentials at the start of the run
 # This avoids a blocking password prompt in the middle of an unattended run
 # (default: false)
 # pre_sudo = false
 pre_sudo = true
-
 
 # Sudo command to be used
 sudo_command = 'sudo'
@@ -109,7 +107,6 @@ disable = [
 # See: https://docs.rs/tracing-subscriber/latest/tracing_subscriber/filter/struct.EnvFilter.html#directives
 # log_filters = ["topgrade::command=debug", "warn"]
 
-
 # Commands to run before anything
 [pre_commands]
 # harper:ignore
@@ -120,7 +117,6 @@ disable = [
 [post_commands]
 # harper:ignore
 # "Emacs Snapshot" = "rm -rf ~/.emacs.d/elpa.bak && cp -rl ~/.emacs.d/elpa ~/.emacs.d/elpa.bak"
-
 
 # Custom commands
 [commands]
@@ -134,7 +130,6 @@ rubygems = 'gem update --system'
 # 'oh-my-fish' = "env SHELL=fish fish -c 'omf update'"
 'ble.sh' = "env SHELL=bash bash -lic 'source \"$HOME/ble.sh/out/ble.sh\" --update'"
 
-
 [python]
 # harper:ignore
 # enable_pip_review = true                         ###disabled by default
@@ -142,15 +137,12 @@ rubygems = 'gem update --system'
 # enable_pipupgrade = true                         ###disabled by default
 # pipupgrade_arguments = "-y -u --pip-path pip"    ###disabled by default
 
-
 [composer]
 # self_update = true
-
 
 [brew]
 # greedy_cask = true
 autoremove = true
-
 
 [linux]
 # Arch Package Manager to use.
@@ -198,11 +190,9 @@ dnf_arguments = '--refresh'
 # Extra Home Manager arguments
 # home_manager_arguments = ['--verbose']
 
-
 [git]
 # How many repos to pull at max in parallel
 # max_concurrency = 5
-
 
 # harper:ignore
 # Additional git repositories to pull
@@ -216,7 +206,6 @@ dnf_arguments = '--refresh'
 
 # Arguments to pass Git when pulling Repositories
 # arguments = "--rebase --autostash"
-
 
 [windows]
 # Manually select Windows updates
@@ -237,28 +226,23 @@ dnf_arguments = '--refresh'
 # Enable WinGet upgrade
 # enable_winget = true
 
-
 [npm]
 # Use sudo if the NPM directory isn't owned by the current user
 # use_sudo = true
-
 
 [yarn]
 # Run `yarn global upgrade` with `sudo`
 # use_sudo = true
 
-
 [vim]
 # For `vim-plug`, execute `PlugUpdate!` instead of `PlugUpdate`
 # force_plug_update = true
-
 
 [firmware]
 # Offer to update firmware; if false just check for and display available updates
 upgrade = true
 
-
-[vagrant] # harper:ignore
+[vagrant]  # harper:ignore
 # Vagrant directories
 # directories = []
 
@@ -268,18 +252,16 @@ upgrade = true
 # Always suspend vagrant boxes instead of powering off
 # always_suspend = true
 
-
 [flatpak]
 # Use sudo for updating the system-wide installation
 use_sudo = true
-
 
 [distrobox]
 # use_root = false
 
 # harper:ignore
 # containers = ["archlinux-latest"]
-[containers] # harper:ignore
+[containers]  # harper:ignore
 # ignored_containers = ["ghcr.io/rancher-sandbox/rancher-desktop/rdx-proxy:latest"]
 runtime = 'podman'
 use_sudo = false
