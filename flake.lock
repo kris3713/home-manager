@@ -160,11 +160,11 @@
     "fisher": {
       "flake": false,
       "locked": {
-        "lastModified": 1769320735,
-        "narHash": "sha256-U1yd8m56YrHXrJFkU8xaOglulOGV0iBvwjU/bdf8tqA=",
+        "lastModified": 1797838622,
+        "narHash": "sha256-PWiQ61cdAPidp06FTGm4UgihKWzr+byRpA0nmj9wCFM=",
         "owner": "jorgebucaran",
         "repo": "fisher",
-        "rev": "791da644d33d392216f6b1a9b5fc1e470db6d7f2",
+        "rev": "1e440bf2e12e171dc8a33c27839faa2b81180bd1",
         "type": "github"
       },
       "original": {
