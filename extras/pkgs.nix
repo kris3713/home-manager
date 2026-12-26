@@ -103,7 +103,7 @@
       nls
       nickel
       nil
-      nixd
+      # nixd
       # Nix manual pages
       nix.man
       nix-info
