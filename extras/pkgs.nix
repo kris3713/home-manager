@@ -140,7 +140,6 @@
       vimv
       vtracer
       witr
-      xxh
       yazi-unwrapped
       yq-go
       zoxide
