@@ -14,7 +14,6 @@
     (with llmAgents; [
       codex
       deja-vu
-      opencode2
       (hermes-agent.override {
         extras = [
           "acp"

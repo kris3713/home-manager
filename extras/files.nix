@@ -63,9 +63,6 @@ in {
     # doge alias
     "${userBinDir}/dog".source = "${pkgs.dogedns}/bin/doge";
 
-    # opencode2 alias
-    "${userBinDir}/opencode".source = "${llmAgents.opencode2}/bin/opencode2";
-
     ## Others
     "${userConfigDir}/atuin/themes" = {
       recursive = true;
